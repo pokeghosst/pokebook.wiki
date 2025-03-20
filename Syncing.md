@@ -1,10 +1,10 @@
 # Introduction
 
-## Main syncing process
+# Main syncing process
 
 
 
-## When no manifest found in cloud provider
+# When no manifest found in cloud provider
 
 ![image](https://github.com/user-attachments/assets/dbb28cf6-48ae-41a9-9677-36725ecabd87)
 
